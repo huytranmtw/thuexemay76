@@ -490,3 +490,120 @@
   height: 100%;
   object-fit: contain;
 }
+
+/* ==============================
+   SECTION ĐẶT XE
+   ============================== */
+
+#dat-xe {
+  background: #e7ece4;
+}
+
+#dat-xe .booking-contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: 50px;
+  align-items: center;
+}
+
+#dat-xe .booking-contact-copy h2 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.15;
+  margin: 0 0 20px;
+}
+
+#dat-xe .booking-contact-copy p:not(.eyebrow) {
+  color: var(--muted, #66736f);
+  font-size: 1.05rem;
+  margin-bottom: 18px;
+}
+
+#dat-xe .booking-contact-copy address {
+  font-style: normal;
+  color: #5b6a65;
+}
+
+#dat-xe .booking-contact-card {
+  background: #fff;
+  border: 1px solid #dfe5df;
+  border-radius: 24px;
+  padding: clamp(24px, 4vw, 36px);
+  box-shadow: 0 18px 50px rgba(17, 51, 43, 0.12);
+  color: #15312b;
+}
+
+#dat-xe .booking-contact-card h3 {
+  font-size: 1.2rem;
+  margin: 0 0 10px;
+}
+
+#dat-xe .booking-phone {
+  display: block;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 850;
+  line-height: 1.15;
+  color: #173e36;
+  margin-bottom: 16px;
+  text-decoration: none;
+}
+
+#dat-xe .booking-contact-card p {
+  color: #66736f;
+  margin: 0 0 22px;
+  line-height: 1.6;
+}
+
+#dat-xe .booking-contact-actions {
+  display: grid;
+  gap: 12px;
+}
+
+#dat-xe .booking-contact-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 54px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 750;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+#dat-xe .booking-contact-button.phone {
+  background: #173e36;
+}
+
+#dat-xe .booking-contact-button.phone:hover {
+  background: #0f2f29;
+}
+
+#dat-xe .booking-contact-button.zalo {
+  background: #0068ff;
+}
+
+#dat-xe .booking-contact-button.zalo:hover {
+  background: #0054d1;
+}
+
+@media (max-width: 900px) {
+  #dat-xe .booking-contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  #dat-xe .booking-contact-card {
+    padding: 22px;
+    border-radius: 18px;
+  }
+
+  #dat-xe .booking-contact-copy h2 {
+    font-size: 2rem;
+  }
+}
